@@ -1,0 +1,204 @@
+ 
+ 
+ body {
+    background-image: url("img/lufi.jpg") ; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-size: cover;
+    background-color:black
+}
+    
+
+
+
+ .GG { 
+    
+    color: rgb(12, 165, 236);
+
+    
+   
+}
+
+
+
+
+
+
+/*-----------------Titulo-----------------*/
+
+header h1 { 
+    
+    color: rgb(163, 8, 8);
+    border: 5px double rgb(163, 8, 8);
+    text-align: center;
+    font-size: 50px;
+    background-image: url("img/fotog.jpg");
+    background-size: cover;
+
+}
+
+
+
+
+
+
+
+
+/*-----------------introduccion-----------------*/
+
+ div p.parafo, h2.titulo {
+    color: rgb(163, 8, 8);
+    text-align: center;
+
+
+}
+
+
+
+
+
+/*-----------------top 3-----------------*/
+
+.top-3 h2.titulo {
+    color: rgb(163, 8, 8);
+    text-align: center;
+}
+
+.top-3 h3.subtitulo {
+    color: rgb(163, 8, 8);
+    text-align: center;
+}
+
+
+.top-3 img.foto {
+    width: 300px
+
+}
+
+
+.top-3 p.parafo {
+   color: rgb(163, 8, 8);
+}
+
+
+
+
+
+
+
+
+/*-----------------top 2-----------------*/
+
+.top-2 h2.titulo {
+    color: rgb(163, 8, 8);
+}
+
+.top-2 h3.subtitulo {
+    color: rgb(163, 8, 8);
+}
+
+.top-2 p.parafo {
+   color: rgb(163, 8, 8);
+}
+
+
+
+
+
+
+/*-----------------top 1-----------------*/
+
+.top-1 h2.titulo {
+    color: rgb(163, 8, 8);
+}
+
+.top-1 h3.subtitulo {
+    color: rgb(163, 8, 8);
+}
+
+.top-1 p.parafo {
+  color: rgb(163, 8, 8);
+}
+
+
+
+
+
+
+
+
+
+
+
+/*-----------------tabla-----------------*/
+
+.otros-roms h2.titulo, li {
+  color: rgb(163, 8, 8);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*-----------------footer-----------------*/
+
+
+
+.footer  { 
+    
+    
+    color: rgb(255, 255, 255);
+
+}
+
+.canal {
+    color: rgb(255, 255, 255);
+}
+
+.git {
+    color: rgb(255, 255, 255);
+}
+
+
+footer {
+    margin-top: 10cm;
+    text-align: center;
+    
+}
+
